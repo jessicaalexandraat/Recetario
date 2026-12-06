@@ -2,7 +2,7 @@
 
 Aplicación web para explorar, buscar y guardar recetas, construida con **Next.js 16 (App Router)**, **TypeScript** y **Tailwind CSS** siguiendo la metodología de **Vibe Coding** (IA como copiloto de desarrollo).
 
-🔗 **Demo en producción:** [https://recetario-beige.vercel.app/]
+🔗 [https://recetario-beige.vercel.app/]
 
 ## Funcionalidades
 
